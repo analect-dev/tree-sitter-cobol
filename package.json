@@ -1,0 +1,13 @@
+{
+  "name": "tree-sitter-cobol",
+  "version": "0.0.1-napi",
+  "description": "COBOL grammar for tree-sitter (patched for N-API / tree-sitter@0.21.x compatibility)",
+  "main": "bindings/node/index.js",
+  "dependencies": {
+    "node-addon-api": "^8.2.1",
+    "node-gyp-build": "^4.8.2"
+  },
+  "scripts": {
+    "install": "node-gyp-build || node-gyp rebuild"
+  }
+}
